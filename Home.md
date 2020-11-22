@@ -43,23 +43,23 @@ API 명세서
 
 **일정**
 
-* [/ - 일정 조회]()
+* [/schedule - 일정 조회](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%A1%B0%ED%9A%8C)
 
-* [/ - 일정 추가]()
+* [/schedule - 일정 추가]()
 
-* [/ - 일정 삭제]()
+* [/schedule - 일정 삭제]()
 
-* [/ - 일정 상세 조회]()
+* [/schedule/{scheduleIndex} - 일정 상세 조회]()
 
-* [/ - 일정 변경]()
+* [/schedule/{scheduleIndex} - 일정 변경]()
 
-* [/ - 태그 조회 (일정)]()
+* [/schedule/tag - 태그 조회 (일정)]()
 
-* [/ - 태그 생성 (일정)]()
+* [/schedule/tag/{tagIndex} - 태그 생성 (일정)]()
 
-* [/ - 태그 변경 (일정)]()
+* [/schedule/tag/{tagIndex} - 태그 변경 (일정)]()
 
-* [/ - 태그 삭제 (일정)]()
+* [/schedule/tag/{tagIndex} - 태그 삭제 (일정)]()
 
 
 **할 일**
