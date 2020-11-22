@@ -1,4 +1,4 @@
-Welcome to the UOrders_Server wiki!
+Welcome to the stonemanager_server wiki!
 
 Base URL :
 
