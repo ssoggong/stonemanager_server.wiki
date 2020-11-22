@@ -55,7 +55,7 @@ API 명세서
 
 * [/schedule/tag - 태그 조회 (일정)]()
 
-* [/schedule/tag/{tagIndex} - 태그 생성 (일정)]()
+* [/schedule/tag - 태그 생성 (일정)]()
 
 * [/schedule/tag/{tagIndex} - 태그 변경 (일정)]()
 
