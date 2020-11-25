@@ -29,7 +29,7 @@ API 명세서
 **프로젝트**
 * [/project - 프로젝트 조회 (프로젝트 탈퇴) ](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A1%B0%ED%9A%8C-(-%ED%83%88%ED%87%B4-%ED%99%94%EB%A9%B4-))
 
-* [/ - 프로젝트 탈퇴]()
+* [/project/{projectIndex} - 프로젝트 탈퇴](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%83%88%ED%87%B4)
 
 * [/ - 프로젝트 상세 조회??(Home)]()
 
