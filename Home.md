@@ -35,7 +35,7 @@ API 명세서
 
 * [/ - 프로젝트 설정 (setting)]()
 
-* [/ - 팀원 조회]()
+* [/project/{projectIndex}/members - 팀원 조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%8C%80%EC%9B%90-%EC%A1%B0%ED%9A%8C)
 
 
 
