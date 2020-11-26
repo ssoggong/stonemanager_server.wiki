@@ -23,7 +23,7 @@ API 명세서
 
 * [/users/password - 비밀번호 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD)
 
-* [/ - 내정보 조회]()
+* [/users - 내정보 조회](https://github.com/ssoggong/stonemanager_server/wiki/%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 
 * [/ - 프로필사진 변경 ( 삭제 ) ]()
 
