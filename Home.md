@@ -78,11 +78,11 @@ API 명세서
 
 * [/task/{taskIndex} - 할 일 상세조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 
-* [/checkList - 체크리스트 생성](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
+* [/checklist - 체크리스트 생성](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
 
-* [/checkList - 체크리스트 삭제]()
+* [/checklist - 체크리스트 삭제]()
 
-* [/checkList/{checkListIndex} - 체크리스트 변경]()
+* [/checklist/{checklistIndex} - 체크리스트 변경]()
 
 * [/ - 첨부파일 추가]()
 
