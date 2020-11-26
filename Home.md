@@ -25,7 +25,7 @@ API 명세서
 
 * [/users - 내정보 조회](https://github.com/ssoggong/stonemanager_server/wiki/%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 
-* [/ - 프로필사진 변경 ( 삭제 ) ]()
+* [/users/profile - 프로필사진 변경 ( 삭제 ) ](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%ED%95%84%EC%82%AC%EC%A7%84-%EB%B3%80%EA%B2%BD)
 
 
 **프로젝트**
