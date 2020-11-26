@@ -80,7 +80,7 @@ API 명세서
 
 * [/checklist - 체크리스트 생성](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
 
-* [/checklist - 체크리스트 삭제]()
+* [/checklist - 체크리스트 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C)
 
 * [/checklist/{checklistIndex} - 체크리스트 변경]()
 
