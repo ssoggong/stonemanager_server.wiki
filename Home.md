@@ -1,6 +1,6 @@
 Welcome to the stonemanager_server wiki!
 
-Base URL :
+Base URL : ec2-13-125-249-225.ap-northeast-2.compute.amazonaws.com/8080
 
 API 명세서
 
@@ -64,17 +64,19 @@ API 명세서
 
 **할 일**
 
-* [/ - 할 일 조회]()
+* [/task - 할 일 조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%A1%B0%ED%9A%8C)
 
-* [/ - 할 일 조회 (태그 필터링)]()
+* [/task - 할 일 변경]()
 
-* [/ - 할 일 상세조회]()
+* [/task - 할 일 추가]()
 
-* [/ - 할 일 변경]()
+* [/task - 할 일 삭제]()
 
-* [/ - 할 일 추가]()
+* [/task?userIndex={userIndex} - 할 일 조회 (유저 필터링)]() ? ? ?
 
-* [/ - 할 일 삭제]()
+* [/task?tagIndex={tagIndex} - 할 일 조회 (태그 필터링)]()
+
+* [/task/{taskIndex} - 할 일 상세조회]()
 
 * [/ - 체크리스트 생성]()
 
