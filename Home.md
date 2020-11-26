@@ -19,7 +19,7 @@ API 명세서
 
 * [/users/register/auth - 인증 코드 확인](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%ED%99%95%EC%9D%B8)
 
-* [/ - 비밀번호 찾기]()
+* [/users/password - 비밀번호 찾기](https://github.com/ssoggong/stonemanager_server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
 
 * [/ - 비밀번호 변경]()
 
