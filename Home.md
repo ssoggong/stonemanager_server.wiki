@@ -68,7 +68,7 @@ API 명세서
 
 * [/task/{taskIndex} - 할 일 변경](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EB%B3%80%EA%B2%BD)
 
-* [/task - 할 일 추가]()
+* [/task - 할 일 추가](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%B6%94%EA%B0%80)
 
 * [/task - 할 일 삭제]()
 
