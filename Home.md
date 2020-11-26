@@ -15,7 +15,9 @@ API 명세서
 
 * [/users/login - 로그인](https://github.com/ssoggong/stonemanager_server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
-* [/ - 이메일 인증??]()
+* [/ - 인증 이메일 전송]()
+
+* [/ - 인증 코드 확인]()
 
 * [/ - 비밀번호 찾기]()
 
