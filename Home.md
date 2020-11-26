@@ -15,9 +15,9 @@ API 명세서
 
 * [/users/login - 로그인](https://github.com/ssoggong/stonemanager_server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
-* [/users/auth/email - 인증 이메일 전송](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1-(-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-))
+* [/users/register/auth/email - 인증 이메일 전송](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1-(-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-))
 
-* [/users/auth - 인증 코드 확인](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%ED%99%95%EC%9D%B8)
+* [/users/register/auth - 인증 코드 확인](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%ED%99%95%EC%9D%B8)
 
 * [/ - 비밀번호 찾기]()
 
