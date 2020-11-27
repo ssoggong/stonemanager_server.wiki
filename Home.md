@@ -47,7 +47,7 @@ API 명세서
 
 **일정**
 
-* [/schedule?year={year}&month={month} - 일정 조회 (연월 필터링)](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%A1%B0%ED%9A%8C-(%EC%97%B0%EC%9B%94-%ED%95%84%ED%84%B0%EB%A7%81))
+* [/schedule?year={year}&month={month} - 일정 조회 (연월 필터링)](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%A1%B0%ED%9A%8C-(%EC%97%B0%EC%9B%94-%ED%95%84%ED%84%B0%EB%A7%81)) ✔️
 
 * [/schedule - 일정 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%B6%94%EA%B0%80) ✔️
 
