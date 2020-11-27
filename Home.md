@@ -90,20 +90,20 @@ API 명세서
 
 * [/attach - 첨부파일 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EC%B6%94%EA%B0%80)
 
-* [/ - 첨부파일 삭제]()
+* [/attach - 첨부파일 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C)
 
-* [/ - 코멘트 추가]()
+* [/comment - 코멘트 추가]()
 
-* [/ - 코멘트 변경]()
+* [/comment/{commentIndex} - 코멘트 변경]()
 
-* [/ - 코멘트 삭제]()
+* [/comment/{commentIndex} - 코멘트 삭제]()
 
-* [/ - 태그 생성 (할 일)]()
+* [/tasktag - 태그 생성 (할 일)]()
 
-* [/ - 태그 변경 (할 일)]()
+* [/tasktag/{tadIndex} - 태그 변경 (할 일)]()
 
-* [/ - 태그 삭제 (할 일)]()
+* [/tasktag/{tagindex} - 태그 삭제 (할 일)]()
 
-* [/ - 태그 조회 (할 일)]()
+* [/tasktag - 태그 조회 (할 일)]()
 
 
