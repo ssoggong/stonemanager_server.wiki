@@ -49,7 +49,7 @@ API 명세서
 
 * [/schedule - 일정 조회](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%A1%B0%ED%9A%8C)
 
-* [/schedule - 일정 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%B6%94%EA%B0%80)
+* [/schedule - 일정 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%B6%94%EA%B0%80) ✔️
 
 * [/schedule - 일정 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EC%82%AD%EC%A0%9C)
 
