@@ -57,9 +57,9 @@ API 명세서
 
 * [/schedule/{scheduleIndex} - 일정 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%EB%B3%80%EA%B2%BD) ✔️
 
-* [/scheduleTag - 일정 태그 조회](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C))
+* [/scheduleTag - 일정 태그 조회](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C)
 
-* [/scheduleTag - 일정 태그 생성](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%ED%83%9C%EA%B7%B8-%EC%83%9D%EC%84%B1))
+* [/scheduleTag - 일정 태그 생성](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%ED%83%9C%EA%B7%B8-%EC%83%9D%EC%84%B1)
 
 * [/scheduleTag/{tagIndex} - 일정 태그 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%BC%EC%A0%95-%ED%83%9C%EA%B7%B8-%EB%B3%80%EA%B2%BD)
 
