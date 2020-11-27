@@ -88,7 +88,7 @@ API 명세서
 
 * [/checklist/{checklistIndex} - 체크리스트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B3%80%EA%B2%BD)
 
-* [/ - 첨부파일 추가]()
+* [/attach - 첨부파일 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EC%B6%94%EA%B0%80)
 
 * [/ - 첨부파일 삭제]()
 
