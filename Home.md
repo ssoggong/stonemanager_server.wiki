@@ -41,7 +41,7 @@ API 명세서
 
 * [/project/{projectIndex}/members - 팀원 조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%8C%80%EC%9B%90-%EC%A1%B0%ED%9A%8C) ✔️
 
-* [/project - 프로젝트 생성](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%84%A4)
+* [/project - 프로젝트 생성](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%84%A4) ✔️
 
 * [/project/students - 수강생 검색](https://github.com/ssoggong/stonemanager_server/wiki/%EC%88%98%EA%B0%95%EC%83%9D-%EC%A1%B0%ED%9A%8C)
 
