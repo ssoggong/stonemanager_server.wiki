@@ -94,7 +94,7 @@ API 명세서
 
 * [/comment - 코멘트 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%B6%94%EA%B0%80) ✔️
 
-* [/comment/{commentIndex} - 코멘트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EB%B3%80%EA%B2%BD) 
+* [/comment/{commentIndex} - 코멘트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EB%B3%80%EA%B2%BD) ✔️
 
 * [/comment/{commentIndex} - 코멘트 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%82%AD%EC%A0%9C)
 
