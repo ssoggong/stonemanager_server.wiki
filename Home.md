@@ -98,8 +98,6 @@ API 명세서
 
 * [/comment/{commentIndex} - 코멘트 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%82%AD%EC%A0%9C)
 
-    * 코멘트 조회는 할 일 상세조회 안에 있는지 확인해보기 !
-
 * [/tasktag - 태그 생성 (할 일)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%ED%83%9C%EA%B7%B8-%EC%83%9D%EC%84%B1)
 
 * [/tasktag/{tagIndex} - 태그 변경 (할 일)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%ED%83%9C%EA%B7%B8-%EB%B3%80%EA%B2%BD)
