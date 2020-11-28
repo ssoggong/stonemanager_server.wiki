@@ -70,13 +70,13 @@ API 명세서
 
 * [/task - 할 일 조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%A1%B0%ED%9A%8C)
 
-* [/task/{taskIndex} - 할 일 변경](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EB%B3%80%EA%B2%BD)
+* [/task/{taskIndex} - 할 일 변경](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EB%B3%80%EA%B2%BD) ✔️
 
-* [/task - 할 일 추가](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%B6%94%EA%B0%80)
+* [/task - 할 일 추가](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%B6%94%EA%B0%80) ✔️
 
-* [/task - 할 일 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%82%AD%EC%A0%9C)
+* [/task - 할 일 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%82%AD%EC%A0%9C) ✔️
 
-* [/task?userIndex={userIndex} - 할 일 조회 (유저 필터링)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%A1%B0%ED%9A%8C---%EC%9C%A0%EC%A0%80-%ED%95%84%ED%84%B0%EB%A7%81)
+* [/task?userIndex={userIndex} - 할 일 조회 (유저 필터링)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%A1%B0%ED%9A%8C---%EC%9C%A0%EC%A0%80-%ED%95%84%ED%84%B0%EB%A7%81) 
 
 * [/task?tagIndex={tagIndex} - 할 일 조회 (태그 필터링)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%A1%B0%ED%9A%8C-(%ED%83%9C%EA%B7%B8-%ED%95%84%ED%84%B0%EB%A7%81))
 
@@ -94,7 +94,7 @@ API 명세서
 
 * [/comment - 코멘트 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%B6%94%EA%B0%80) ✔️
 
-* [/comment/{commentIndex} - 코멘트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EB%B3%80%EA%B2%BD)
+* [/comment/{commentIndex} - 코멘트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EB%B3%80%EA%B2%BD) 
 
 * [/comment/{commentIndex} - 코멘트 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%82%AD%EC%A0%9C)
 
