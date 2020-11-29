@@ -13,7 +13,7 @@ API 명세서
 **유저**
 * [/users/register - 회원가입](https://github.com/ssoggong/stonemanager_server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) ✔️
 
-* [/users/login - 로그인](https://github.com/ssoggong/stonemanager_server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* [/users/login - 로그인](https://github.com/ssoggong/stonemanager_server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) ✔️
 
 * [/users/register/auth/email - 인증 이메일 전송](https://github.com/ssoggong/stonemanager_server/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1-(-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-))
 
