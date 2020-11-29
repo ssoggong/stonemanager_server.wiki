@@ -71,7 +71,7 @@ API 명세서
 
 **할 일**
 
-* [/task - 할 일 조회 (필터링 포함)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%A1%B0%ED%9A%8C) ✔️
+* [/task - 할 일 조회 (필터링 포함)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-(%ED%95%84%ED%84%B0%EB%A7%81-%ED%8F%AC%ED%95%A8)) ✔️
 
 * [/task/{taskIndex} - 할 일 변경](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EB%B3%80%EA%B2%BD) ✔️
 
