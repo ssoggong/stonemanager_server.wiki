@@ -99,7 +99,7 @@ API 명세서
 
 * [/tasktag - 태그 생성 (할 일)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%ED%83%9C%EA%B7%B8-%EC%83%9D%EC%84%B1) ✔️
 
-* [/tasktag/{tagIndex} - 태그 변경 (할 일)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%ED%83%9C%EA%B7%B8-%EB%B3%80%EA%B2%BD)
+* [/tasktag/{tagIndex} - 태그 변경 (할 일)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%ED%83%9C%EA%B7%B8-%EB%B3%80%EA%B2%BD) ✔️
 
 * [/tasktag/{tagindex} - 태그 삭제 (할 일)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%ED%83%9C%EA%B7%B8-%EC%82%AD%EC%A0%9C)
 
