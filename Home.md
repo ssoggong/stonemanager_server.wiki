@@ -79,14 +79,14 @@ API 명세서
 
 * [/task - 할 일 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%82%AD%EC%A0%9C) ✔️
 
-* [/task/{taskIndex} - 할 일 상세조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
+* [/task/{taskIndex} - 할 일 상세조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%95%A0-%EC%9D%BC-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) ✔️
 
-* [/checklist - 체크리스트 생성](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
+* [/checklist - 체크리스트 생성](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1) ✔️
+ 
+* [/checklist - 체크리스트 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C) ✔️
 
-* [/checklist - 체크리스트 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C)
-
-* [/checklist/{checklistIndex} - 체크리스트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B3%80%EA%B2%BD)
-
+* [/checklist/{checklistIndex} - 체크리스트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B3%80%EA%B2%BD) ✔️
+ 
 * [/file - 첨부파일 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EC%B6%94%EA%B0%80) ✔️
 
 * [/file/{fileIndex} - 첨부파일 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C) ✔️
