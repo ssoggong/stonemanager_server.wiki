@@ -37,7 +37,7 @@ API 명세서
 
 * [/project/{projectIndex} - 프로젝트 상세 조회 - 대시보드(Home)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%81%EC%84%B8---%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C) ✔️
 
-* [/project/{projectIndex} - 프로젝트 설정 (setting)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
+* [/project/{projectIndex} - 프로젝트 설정 (setting)](https://github.com/ssoggong/stonemanager_server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95) ✔️
 
 * [/project/{projectIndex}/members - 팀원 조회](https://github.com/ssoggong/stonemanager_server/wiki/%ED%8C%80%EC%9B%90-%EC%A1%B0%ED%9A%8C) ✔️
 
