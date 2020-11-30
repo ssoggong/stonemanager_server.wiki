@@ -91,6 +91,8 @@ API 명세서
 
 * [/file/{fileIndex} - 첨부파일 삭제](https://github.com/ssoggong/stonemanager_server/wiki/%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C) ✔️
 
+* [/file/{fileIndex} - 첨부파일 다운](https://github.com/ssoggong/stonemanager_server/wiki/%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C
+
 * [/comment - 코멘트 추가](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%B6%94%EA%B0%80) ✔️
 
 * [/comment/{commentIndex} - 코멘트 변경](https://github.com/ssoggong/stonemanager_server/wiki/%EC%BD%94%EB%A9%98%ED%8A%B8-%EB%B3%80%EA%B2%BD) ✔️
