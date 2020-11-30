@@ -45,7 +45,7 @@ API 명세서
 
 * [/project/students - 수강생 검색](https://github.com/ssoggong/stonemanager_server/wiki/%EC%88%98%EA%B0%95%EC%83%9D-%EC%A1%B0%ED%9A%8C) ✔️
 
-* [/project/{projectId}/members/{memberUserId} - 팀원 요청 수락](https://github.com/ssoggong/stonemanager_server/wiki/_new) // 해야함
+* [/project/{projectIndex}/members/{memberUserId} - 팀원 요청 수락](https://github.com/ssoggong/stonemanager_server/wiki/_new) // 해야함
 
 
 **일정**
